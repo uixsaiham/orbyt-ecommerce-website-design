@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React from 'react';
 import { useStore } from '../context/StoreContext';
 import {
@@ -239,12 +240,12 @@ export function CheckoutPaymentScreen() {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16, width: '100%' }}>
                   <img
-                    src={payMethod === 'card' ? '/assets/c1f29.svg' : '/assets/c1d29.svg'}
+                    src={payMethod === 'card' ? asset('c1f29.svg') : asset('c1d29.svg')}
                     alt=""
                     width={20}
                     height={20}
                   />
-                  <img src="/assets/5ac1a.svg" alt="" width={22} height={22} />
+                  <img src={asset("5ac1a.svg")} alt="" width={22} height={22} />
                   <span className="t-label-m" style={{ flex: 1 }}>
                     Credit or debit card
                   </span>
@@ -334,7 +335,7 @@ export function CheckoutPaymentScreen() {
                     }}
                   >
                     <img
-                      src={selected ? '/assets/c1f29.svg' : '/assets/c1d29.svg'}
+                      src={selected ? asset('c1f29.svg') : asset('c1d29.svg')}
                       alt=""
                       width={20}
                       height={20}
@@ -374,7 +375,7 @@ export function CheckoutPaymentScreen() {
                   }}
                 >
                   {checkoutInfo.billingSame && (
-                    <img src="/assets/0da47.svg" alt="" width={14} height={14} />
+                    <img src={asset("0da47.svg")} alt="" width={14} height={14} />
                   )}
                 </span>
                 <span className="t-body-m">Billing address same as shipping</span>
@@ -402,7 +403,7 @@ export function CheckoutPaymentScreen() {
                 gap: 10,
               }}
             >
-              <img src="/assets/daa8a.svg" alt="" width={18} height={18} />
+              <img src={asset("daa8a.svg")} alt="" width={18} height={18} />
               <p className="t-body-s">
                 You&apos;ll be charged {formatEur(totalEur)} in {region.currencyCode}. Your
                 bank&apos;s exchange rate may apply to non-{region.currencyCode} cards.
@@ -417,7 +418,7 @@ export function CheckoutPaymentScreen() {
               onClick={() => placeOrder()}
             >
               <span>Pay {formatEur(totalEur)}</span>
-              <img src="/assets/9266c.svg" alt="" width={20} height={20} />
+              <img src={asset("9266c.svg")} alt="" width={20} height={20} />
             </button>
 
             <div
@@ -429,7 +430,7 @@ export function CheckoutPaymentScreen() {
                 width: '100%',
               }}
             >
-              <img src="/assets/ddd6a.svg" alt="" width={14} height={14} />
+              <img src={asset("ddd6a.svg")} alt="" width={14} height={14} />
               <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
                 Encrypted payment · 3-D Secure · PCI DSS compliant
               </span>

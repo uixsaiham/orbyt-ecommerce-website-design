@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useState } from 'react';
 import { CATALOG, getProductBySlug } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
@@ -68,7 +69,7 @@ export function CompareScreen() {
             style={{ display: 'inline-flex', alignItems: 'center', gap: 12 }}
           >
             <img
-              src={highlightDiff ? '/assets/ddcb1.svg' : '/assets/aa332.svg'}
+              src={highlightDiff ? asset('ddcb1.svg') : asset('aa332.svg')}
               alt=""
               width={40}
               height={24}
@@ -241,7 +242,7 @@ export function CompareScreen() {
                           justifyContent: 'center',
                         }}
                       >
-                        <img src="/assets/4ac68.svg" alt="" width={14} height={14} />
+                        <img src={asset("4ac68.svg")} alt="" width={14} height={14} />
                       </button>
                     )}
                   </div>

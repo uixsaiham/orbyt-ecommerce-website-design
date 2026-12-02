@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { Footer, Header } from '../components/SharedUI';
@@ -42,7 +43,7 @@ export function OrderConfirmedScreen() {
             justifyContent: 'center',
           }}
         >
-          <img src="/assets/1011e.svg" alt="Confirmed" width={40} height={40} />
+          <img src={asset("1011e.svg")} alt="Confirmed" width={40} height={40} />
         </div>
 
         <span className="t-mono-label" style={{ color: 'var(--color-text-brand)' }}>
@@ -73,7 +74,7 @@ export function OrderConfirmedScreen() {
             onClick={() => navigate('/track-order')}
           >
             <span>Track your order</span>
-            <img src="/assets/02221.svg" alt="" width={20} height={20} />
+            <img src={asset("02221.svg")} alt="" width={20} height={20} />
           </button>
           <button
             type="button"
@@ -89,7 +90,7 @@ export function OrderConfirmedScreen() {
       <section className="orbyt-container-narrow" style={{ padding: '0 200px 56px' }}>
         <div style={{ display: 'flex', alignItems: 'flex-start', width: '100%' }}>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
-            <img src="/assets/22ed3.svg" alt="" width={16} height={16} />
+            <img src={asset("22ed3.svg")} alt="" width={16} height={16} />
             <span className="t-label-m">Confirmed</span>
             <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
               Today
@@ -101,7 +102,7 @@ export function OrderConfirmedScreen() {
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
-            <img src="/assets/edb72.svg" alt="" width={16} height={16} />
+            <img src={asset("edb72.svg")} alt="" width={16} height={16} />
             <span className="t-label-m">Packed</span>
             <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
               Tue 3 Dec
@@ -113,7 +114,7 @@ export function OrderConfirmedScreen() {
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
-            <img src="/assets/8a79c.svg" alt="" width={16} height={16} />
+            <img src={asset("8a79c.svg")} alt="" width={16} height={16} />
             <span className="t-label-m" style={{ color: 'var(--color-text-tertiary)' }}>
               Shipped
             </span>
@@ -127,7 +128,7 @@ export function OrderConfirmedScreen() {
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
-            <img src="/assets/8a79c.svg" alt="" width={16} height={16} />
+            <img src={asset("8a79c.svg")} alt="" width={16} height={16} />
             <span className="t-label-m" style={{ color: 'var(--color-text-tertiary)' }}>
               Delivered
             </span>
@@ -329,7 +330,7 @@ export function OrderConfirmedScreen() {
             >
               <h2 className="t-h4">Payment</h2>
               <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                <img src="/assets/5ac1a.svg" alt="" width={22} height={22} />
+                <img src={asset("5ac1a.svg")} alt="" width={22} height={22} />
                 <span className="t-body-m">{activeOrder.paymentSummary}</span>
               </div>
             </div>

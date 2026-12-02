@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React from 'react';
 import { useStore } from '../context/StoreContext';
 import {
@@ -163,7 +164,7 @@ export function CheckoutShippingScreen() {
                   }}
                 >
                   {checkoutInfo.marketingOptIn && (
-                    <img src="/assets/0da47.svg" alt="" width={14} height={14} />
+                    <img src={asset("0da47.svg")} alt="" width={14} height={14} />
                   )}
                 </span>
                 <span className="t-body-s">Email me about new drops and restocks</span>
@@ -248,7 +249,7 @@ export function CheckoutShippingScreen() {
               />
 
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <img src="/assets/49cb3.svg" alt="" width={14} height={14} />
+                <img src={asset("49cb3.svg")} alt="" width={14} height={14} />
                 <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
                   Address fields adapt to each country&apos;s postal format.
                 </span>
@@ -290,7 +291,7 @@ export function CheckoutShippingScreen() {
               {[
                 {
                   id: 'express' as const,
-                  icon: '/assets/0c877.svg',
+                  icon: asset('0c877.svg'),
                   title: 'Express · DHL',
                   sub: 'Thu 5 Dec to Mon 9 Dec · tracked',
                   priceLabel: 'Free',
@@ -299,7 +300,7 @@ export function CheckoutShippingScreen() {
                 },
                 {
                   id: 'priority' as const,
-                  icon: '/assets/9c455.svg',
+                  icon: asset('9c455.svg'),
                   title: 'Priority · UPS',
                   sub: 'Next business day if ordered by 15:00',
                   priceLabel: formatEur(19),
@@ -308,7 +309,7 @@ export function CheckoutShippingScreen() {
                 },
                 {
                   id: 'pickup' as const,
-                  icon: '/assets/7305d.svg',
+                  icon: asset('7305d.svg'),
                   title: 'Pickup point · PostNord',
                   sub: `Collect from 1,600 points in ${region.country}`,
                   priceLabel: formatEur(0),
@@ -337,7 +338,7 @@ export function CheckoutShippingScreen() {
                     }}
                   >
                     <img
-                      src={selected ? '/assets/c1f29.svg' : '/assets/c1d29.svg'}
+                      src={selected ? asset('c1f29.svg') : asset('c1d29.svg')}
                       alt=""
                       width={20}
                       height={20}
@@ -380,7 +381,7 @@ export function CheckoutShippingScreen() {
                 onClick={() => navigate('/bag')}
                 style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
               >
-                <img src="/assets/7d069.svg" alt="" width={16} height={16} />
+                <img src={asset("7d069.svg")} alt="" width={16} height={16} />
                 <span>Back to bag</span>
               </button>
 
@@ -390,7 +391,7 @@ export function CheckoutShippingScreen() {
                 onClick={handleContinue}
               >
                 <span>Continue to payment</span>
-                <img src="/assets/21ff4.svg" alt="" width={20} height={20} />
+                <img src={asset("21ff4.svg")} alt="" width={20} height={20} />
               </button>
             </div>
           </div>

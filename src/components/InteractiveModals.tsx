@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useEffect, useState } from 'react';
 import { CATALOG, getProductBySlug } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
@@ -28,7 +29,7 @@ export function SearchCommandModalOverlay() {
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <div className="search-bar" style={{ flex: 1, width: 'auto', height: 50 }}>
-            <img src="/assets/d979b.svg" alt="" width={18} height={18} />
+            <img src={asset("d979b.svg")} alt="" width={18} height={18} />
             <input
               type="text"
               autoFocus
@@ -68,7 +69,7 @@ export function SearchCommandModalOverlay() {
               flexShrink: 0,
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -231,7 +232,7 @@ export function WishlistDrawerOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -455,7 +456,7 @@ export function AccountDrawerOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -591,17 +592,17 @@ export function FilmModalOverlay() {
     {
       title: '01 · City mode, on.',
       caption: '8 microphones sample street & metro noise 200 times per second.',
-      img: '/assets/c55bc.png',
+      img: asset('c55bc.png'),
     },
     {
       title: '02 · Silence, reshaped.',
       caption: '40 mm beryllium-coated drivers keep sub-bass tight even at −32 dB ANC.',
-      img: '/assets/308f5.png',
+      img: asset('308f5.png'),
     },
     {
       title: '03 · Three finishes. 60 hours.',
       caption: 'Graphite, Porcelain, and Signal — engineered for a full week of travel.',
-      img: '/assets/96af7.png',
+      img: asset('96af7.png'),
     },
   ];
 
@@ -670,7 +671,7 @@ export function FilmModalOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="Close" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="Close" width={18} height={18} />
           </button>
 
           <div style={{ position: 'absolute', left: 32, right: 32, bottom: 28, display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -782,7 +783,7 @@ export function TradeInModalOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -927,7 +928,7 @@ export function ArPreviewModalOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -1096,7 +1097,7 @@ export function SupportChatOverlay() {
             justifyContent: 'center',
           }}
         >
-          <img src="/assets/e280e.svg" alt="Close" width={14} height={14} />
+          <img src={asset("e280e.svg")} alt="Close" width={14} height={14} />
         </button>
       </div>
 
@@ -1258,7 +1259,7 @@ export function InfoSheetModalOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 

@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useEffect, useState } from 'react';
 import { CATALOG } from '../data/catalog';
 import { RoutePath, useStore } from '../context/StoreContext';
@@ -39,19 +40,19 @@ export function Rating({
     <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
       <div style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}>
         <span className="svg-icon">
-          <img src="/assets/52ee5.svg" alt="" width={14} height={14} />
+          <img src={asset("52ee5.svg")} alt="" width={14} height={14} />
         </span>
         <span className="svg-icon">
-          <img src="/assets/52ee5.svg" alt="" width={14} height={14} />
+          <img src={asset("52ee5.svg")} alt="" width={14} height={14} />
         </span>
         <span className="svg-icon">
-          <img src="/assets/52ee5.svg" alt="" width={14} height={14} />
+          <img src={asset("52ee5.svg")} alt="" width={14} height={14} />
         </span>
         <span className="svg-icon">
-          <img src="/assets/52ee5.svg" alt="" width={14} height={14} />
+          <img src={asset("52ee5.svg")} alt="" width={14} height={14} />
         </span>
         <span className="svg-icon">
-          <img src="/assets/90b29.svg" alt="" width={14} height={14} />
+          <img src={asset("90b29.svg")} alt="" width={14} height={14} />
         </span>
       </div>
       <span className="t-label-s" style={{ color: 'var(--color-text-primary)' }}>
@@ -82,7 +83,7 @@ export function QuantityStepper({
         onClick={onDecrement}
         aria-label="Decrease quantity"
       >
-        <img src="/assets/49642.svg" alt="" width={16} height={16} />
+        <img src={asset("49642.svg")} alt="" width={16} height={16} />
       </button>
       <span className="t-label-l qty-stepper-value">{qty}</span>
       <button
@@ -91,7 +92,7 @@ export function QuantityStepper({
         onClick={onIncrement}
         aria-label="Increase quantity"
       >
-        <img src="/assets/24881.svg" alt="" width={16} height={16} />
+        <img src={asset("24881.svg")} alt="" width={16} height={16} />
       </button>
     </div>
   );
@@ -192,7 +193,7 @@ export function ProductCard({ item }: { item: ProductCardData }) {
           }
         >
           <img
-            src="/assets/0adb7.svg"
+            src={asset("0adb7.svg")}
             alt=""
             width={18}
             height={18}
@@ -202,21 +203,21 @@ export function ProductCard({ item }: { item: ProductCardData }) {
 
         <div className="product-card-hover-actions">
           <button type="button" className="product-card-compare-pill t-label-s" onClick={handleCompare}>
-            <img src="/assets/7adea.svg" alt="" width={14} height={14} />
+            <img src={asset("7adea.svg")} alt="" width={14} height={14} />
             <span>Compare</span>
           </button>
           <button type="button" className="product-card-quick-add t-label-m" onClick={handleQuickAdd}>
             <span>Quick add</span>
-            <img src="/assets/8a652.svg" alt="" width={18} height={18} />
+            <img src={asset("8a652.svg")} alt="" width={18} height={18} />
           </button>
         </div>
       </div>
 
       <div className="product-card-info">
         <div className="product-card-swatches">
-          <img src="/assets/c88f6.svg" alt="" width={14} height={14} />
-          <img src="/assets/e847c.svg" alt="" width={14} height={14} />
-          <img src="/assets/bdeb5.svg" alt="" width={14} height={14} />
+          <img src={asset("c88f6.svg")} alt="" width={14} height={14} />
+          <img src={asset("e847c.svg")} alt="" width={14} height={14} />
+          <img src={asset("bdeb5.svg")} alt="" width={14} height={14} />
           <span className="t-label-s" style={{ color: 'var(--color-text-secondary)' }}>
             +1
           </span>
@@ -341,7 +342,7 @@ export function Header({
               <span className="t-label-s">
                 {region.code} · {region.currencyBadge}
               </span>
-              <img src="/assets/344c8.svg" alt="" width={14} height={14} />
+              <img src={asset("344c8.svg")} alt="" width={14} height={14} />
             </button>
           </div>
         </div>
@@ -361,7 +362,7 @@ export function Header({
               }}
             >
               <img
-                src={isDark ? '/assets/0ad24.svg' : '/assets/e7856.svg'}
+                src={isDark ? asset('0ad24.svg') : asset('e7856.svg')}
                 alt="ORBYT"
                 width={28}
                 height={28}
@@ -413,7 +414,7 @@ export function Header({
           <div className="header-nav-right">
             <div style={{ position: 'relative' }}>
               <div className={`search-bar ${isDark ? 'dark' : ''}`}>
-                <img src="/assets/d979b.svg" alt="" width={18} height={18} />
+                <img src={asset("d979b.svg")} alt="" width={18} height={18} />
                 <input
                   type="text"
                   value={query}
@@ -505,7 +506,7 @@ export function Header({
               className="header-link"
             >
               <img
-                src={isDark ? '/assets/dd79a.svg' : '/assets/3c28d.svg'}
+                src={isDark ? asset('dd79a.svg') : asset('3c28d.svg')}
                 alt=""
                 width={22}
                 height={22}
@@ -520,7 +521,7 @@ export function Header({
               style={{ position: 'relative' }}
             >
               <img
-                src={isDark ? '/assets/b6cb0.svg' : '/assets/853b1.svg'}
+                src={isDark ? asset('b6cb0.svg') : asset('853b1.svg')}
                 alt=""
                 width={22}
                 height={22}
@@ -556,7 +557,7 @@ export function Header({
               aria-label="Open bag"
             >
               <img
-                src={isDark ? '/assets/ecd6b.svg' : '/assets/68df4.svg'}
+                src={isDark ? asset('ecd6b.svg') : asset('68df4.svg')}
                 alt=""
                 width={18}
                 height={18}
@@ -760,7 +761,7 @@ export function CheckoutStepsBar({
               className="t-label-m header-link"
               style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
             >
-              <img src="/assets/7d069.svg" alt="" width={16} height={16} />
+              <img src={asset("7d069.svg")} alt="" width={16} height={16} />
               <span>{backLabel}</span>
             </button>
           )}
@@ -837,7 +838,7 @@ export function CheckoutStepsBar({
             opacity: showSideControls ? 1 : 0,
           }}
         >
-          <img src="/assets/4351d.svg" alt="" width={16} height={16} />
+          <img src={asset("4351d.svg")} alt="" width={16} height={16} />
           <span className="t-label-m">Secure checkout</span>
         </div>
       </div>
@@ -1056,7 +1057,7 @@ export function CheckoutSideSummary() {
           gap: 10,
         }}
       >
-        <img src="/assets/c4038.svg" alt="" width={18} height={18} style={{ flexShrink: 0 }} />
+        <img src={asset("c4038.svg")} alt="" width={18} height={18} style={{ flexShrink: 0 }} />
         <p className="t-body-s" style={{ color: 'var(--color-text-primary)' }}>
           Shipped DDP from our Rotterdam hub. Nothing extra to pay at delivery.
         </p>

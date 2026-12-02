@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useEffect, useState } from 'react';
 import { CATALOG, CatalogProduct } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
@@ -301,7 +302,7 @@ export function CategoryAudioScreen() {
             flexShrink: 0,
           }}
         >
-          {isChecked && <img src="/assets/0da47.svg" alt="" width={14} height={14} />}
+          {isChecked && <img src={asset("0da47.svg")} alt="" width={14} height={14} />}
         </span>
         <span className="t-body-m" style={{ flex: 1 }}>
           {label}
@@ -335,7 +336,7 @@ export function CategoryAudioScreen() {
             >
               Home
             </button>
-            <img src="/assets/6abd6.svg" alt="" width={14} height={14} />
+            <img src={asset("6abd6.svg")} alt="" width={14} height={14} />
             <span className="t-body-s">{meta.title}</span>
           </div>
 
@@ -410,7 +411,7 @@ export function CategoryAudioScreen() {
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <img src="/assets/2324d.svg" alt="" width={18} height={18} />
+                <img src={asset("2324d.svg")} alt="" width={18} height={18} />
                 <span className="t-label-l">Filters</span>
               </div>
               <button
@@ -434,7 +435,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Price</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -536,7 +537,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Color</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -553,14 +554,14 @@ export function CategoryAudioScreen() {
                       name: 'Graphite',
                       src:
                         selectedColor === 'Graphite'
-                          ? '/assets/6ecdd.svg'
-                          : '/assets/a57eb.svg',
+                          ? asset('6ecdd.svg')
+                          : asset('a57eb.svg'),
                       disabled: false,
                     },
-                    { name: 'Porcelain', src: '/assets/f934f.svg', disabled: false },
-                    { name: 'Signal', src: '/assets/c654b.svg', disabled: false },
-                    { name: 'Olive', src: '/assets/354a2.svg', disabled: false },
-                    { name: 'Sand', src: '/assets/eea70.svg', disabled: true },
+                    { name: 'Porcelain', src: asset('f934f.svg'), disabled: false },
+                    { name: 'Signal', src: asset('c654b.svg'), disabled: false },
+                    { name: 'Olive', src: asset('354a2.svg'), disabled: false },
+                    { name: 'Sand', src: asset('eea70.svg'), disabled: true },
                   ].map((sw) => {
                     const isSel = selectedColor === sw.name;
                     return (
@@ -603,7 +604,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Noise cancelling</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -633,7 +634,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Connectivity</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -664,7 +665,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Battery life</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -693,7 +694,7 @@ export function CategoryAudioScreen() {
               >
                 <span className="t-label-m">Availability</span>
                 <img
-                  src="/assets/adf75.svg"
+                  src={asset("adf75.svg")}
                   alt=""
                   width={16}
                   height={16}
@@ -722,7 +723,7 @@ export function CategoryAudioScreen() {
                   >
                     <span className="t-body-m">{t.label}</span>
                     <img
-                      src={toggles[t.key] ? '/assets/ddcb1.svg' : '/assets/aa332.svg'}
+                      src={toggles[t.key] ? asset('ddcb1.svg') : asset('aa332.svg')}
                       alt=""
                       width={40}
                       height={24}
@@ -768,7 +769,7 @@ export function CategoryAudioScreen() {
                     }}
                   >
                     <span className="t-label-s">{chip.label}</span>
-                    <img src="/assets/55b33.svg" alt="Remove" width={14} height={14} />
+                    <img src={asset("55b33.svg")} alt="Remove" width={14} height={14} />
                   </button>
                 ))}
               </div>
@@ -788,7 +789,7 @@ export function CategoryAudioScreen() {
                   }}
                 >
                   <span className="t-label-m">Sort: {sortBy}</span>
-                  <img src="/assets/0b4ef.svg" alt="" width={16} height={16} />
+                  <img src={asset("0b4ef.svg")} alt="" width={16} height={16} />
                 </button>
 
                 {sortMenuOpen && (
@@ -861,7 +862,7 @@ export function CategoryAudioScreen() {
                       justifyContent: 'center',
                     }}
                   >
-                    <img src="/assets/eedee.svg" alt="" width={16} height={16} />
+                    <img src={asset("eedee.svg")} alt="" width={16} height={16} />
                   </button>
                   <button
                     type="button"
@@ -877,7 +878,7 @@ export function CategoryAudioScreen() {
                       justifyContent: 'center',
                     }}
                   >
-                    <img src="/assets/b13ef.svg" alt="" width={16} height={16} />
+                    <img src={asset("b13ef.svg")} alt="" width={16} height={16} />
                   </button>
                 </div>
               </div>
@@ -917,7 +918,7 @@ export function CategoryAudioScreen() {
                       }}
                     >
                       <img
-                        src="/assets/e85a7.png"
+                        src={asset("e85a7.png")}
                         alt="Halo One + Travel Kit"
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                       />

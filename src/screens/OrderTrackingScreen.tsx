@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { Badge, Footer, Header } from '../components/SharedUI';
@@ -228,7 +229,7 @@ export function OrderTrackingScreen() {
                 }}
               >
                 <div style={{ position: 'absolute', left: 0, top: 0, width: 860, height: 380 }}>
-                  <img src="/assets/afa7a.svg" alt="Shipment route map" width={860} height={380} />
+                  <img src={asset("afa7a.svg")} alt="Shipment route map" width={860} height={380} />
                 </div>
 
                 {/* Rotterdam label */}
@@ -358,7 +359,7 @@ export function OrderTrackingScreen() {
                         }}
                       >
                         {s.status === 'done' && (
-                          <img src="/assets/8d980.svg" alt="" width={14} height={14} />
+                          <img src={asset("8d980.svg")} alt="" width={14} height={14} />
                         )}
                       </div>
                       <span
@@ -421,7 +422,7 @@ export function OrderTrackingScreen() {
                   </span>
                   <div style={{ paddingTop: 4 }}>
                     <img
-                      src={entry.active ? '/assets/cee99.svg' : '/assets/f9463.svg'}
+                      src={entry.active ? asset('cee99.svg') : asset('f9463.svg')}
                       alt=""
                       width={10}
                       height={10}
@@ -571,7 +572,7 @@ export function OrderTrackingScreen() {
                 onClick={() => setSupportChatOpen(true)}
               >
                 <span>Start a chat</span>
-                <img src="/assets/7a266.svg" alt="" width={18} height={18} />
+                <img src={asset("7a266.svg")} alt="" width={18} height={18} />
               </button>
             </div>
           </div>

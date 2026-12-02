@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useEffect, useState } from 'react';
 import { getProductBySlug } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
@@ -155,7 +156,7 @@ export function ProductHaloOneScreen() {
           >
             Home
           </button>
-          <img src="/assets/6abd6.svg" alt="" width={14} height={14} />
+          <img src={asset("6abd6.svg")} alt="" width={14} height={14} />
           <button
             type="button"
             className="t-body-s header-link"
@@ -166,7 +167,7 @@ export function ProductHaloOneScreen() {
           </button>
           {product.audioSubcat && (
             <>
-              <img src="/assets/6abd6.svg" alt="" width={14} height={14} />
+              <img src={asset("6abd6.svg")} alt="" width={14} height={14} />
               <button
                 type="button"
                 className="t-body-s header-link"
@@ -177,7 +178,7 @@ export function ProductHaloOneScreen() {
               </button>
             </>
           )}
-          <img src="/assets/6abd6.svg" alt="" width={14} height={14} />
+          <img src={asset("6abd6.svg")} alt="" width={14} height={14} />
           <span className="t-body-s">{product.name}</span>
         </div>
       </div>
@@ -271,7 +272,7 @@ export function ProductHaloOneScreen() {
                   color: 'var(--color-text-inverse)',
                 }}
               >
-                <img src="/assets/cffdb.svg" alt="" width={14} height={14} />
+                <img src={asset("cffdb.svg")} alt="" width={14} height={14} />
                 <span className="t-label-s">View in your room · AR</span>
               </button>
 
@@ -317,7 +318,7 @@ export function ProductHaloOneScreen() {
                     justifyContent: 'center',
                   }}
                 >
-                  <img src="/assets/333ef.svg" alt="" width={18} height={18} />
+                  <img src={asset("333ef.svg")} alt="" width={18} height={18} />
                 </button>
                 <button
                   type="button"
@@ -333,7 +334,7 @@ export function ProductHaloOneScreen() {
                     justifyContent: 'center',
                   }}
                 >
-                  <img src="/assets/d5ca4.svg" alt="" width={18} height={18} />
+                  <img src={asset("d5ca4.svg")} alt="" width={18} height={18} />
                 </button>
               </div>
             </div>
@@ -530,7 +531,7 @@ export function ProductHaloOneScreen() {
                     }}
                   >
                     <img
-                      src={isSel ? '/assets/c6b1c.svg' : '/assets/150e2.svg'}
+                      src={isSel ? asset('c6b1c.svg') : asset('150e2.svg')}
                       alt=""
                       width={20}
                       height={20}
@@ -617,7 +618,7 @@ export function ProductHaloOneScreen() {
                     flexShrink: 0,
                   }}
                 >
-                  {careSelected && <img src="/assets/0da47.svg" alt="" width={14} height={14} />}
+                  {careSelected && <img src={asset("0da47.svg")} alt="" width={14} height={14} />}
                 </span>
                 <div style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: 2 }}>
                   <span className="t-label-m">ORBYT Care · 2 years</span>
@@ -643,7 +644,7 @@ export function ProductHaloOneScreen() {
                 style={{ flex: 1, whiteSpace: 'pre' }}
               >
                 <span>{`Add to bag  ·  ${formatEur(lineTotalEur, false)}`}</span>
-                <img src="/assets/671d3.svg" alt="" width={20} height={20} />
+                <img src={asset("671d3.svg")} alt="" width={20} height={20} />
               </button>
               <button
                 type="button"
@@ -662,7 +663,7 @@ export function ProductHaloOneScreen() {
                 }}
               >
                 <img
-                  src="/assets/53f1f.svg"
+                  src={asset("53f1f.svg")}
                   alt=""
                   width={20}
                   height={20}
@@ -692,7 +693,7 @@ export function ProductHaloOneScreen() {
                   gap: 14,
                 }}
               >
-                <img src="/assets/3327a.svg" alt="" width={20} height={20} />
+                <img src={asset("3327a.svg")} alt="" width={20} height={20} />
                 <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 2 }}>
                   <span className="t-label-m">
                     Deliver to {region.city}, {region.country}
@@ -720,7 +721,7 @@ export function ProductHaloOneScreen() {
                   gap: 14,
                 }}
               >
-                <img src="/assets/0453b.svg" alt="" width={20} height={20} />
+                <img src={asset("0453b.svg")} alt="" width={20} height={20} />
                 <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 2 }}>
                   <span className="t-label-m">Express · Thu 5 Dec</span>
                   <span className="t-body-s" style={{ color: 'var(--color-text-success)' }}>
@@ -738,7 +739,7 @@ export function ProductHaloOneScreen() {
                   gap: 14,
                 }}
               >
-                <img src="/assets/0109d.svg" alt="" width={20} height={20} />
+                <img src={asset("0109d.svg")} alt="" width={20} height={20} />
                 <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 2 }}>
                   <span className="t-label-m">Duties and VAT included</span>
                   <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
@@ -755,7 +756,7 @@ export function ProductHaloOneScreen() {
                   gap: 14,
                 }}
               >
-                <img src="/assets/bc1de.svg" alt="" width={20} height={20} />
+                <img src={asset("bc1de.svg")} alt="" width={20} height={20} />
                 <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 2 }}>
                   <span className="t-label-m">30-day free returns</span>
                   <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
@@ -817,9 +818,9 @@ export function ProductHaloOneScreen() {
             >
               {[
                 { name: product.name, desc: 'Factory calibrated & charged to 80%', img: selectedFinish.image },
-                { name: 'Protective Travel Pouch', desc: 'Recycled ballistic nylon shell', img: '/assets/f270d.png' },
-                { name: 'Braided USB-C Cable', desc: '1.2 m lossless audio & fast charge', img: '/assets/eb0d5.png' },
-                { name: 'Quick Start & Global Warranty', desc: '2-year coverage in 40 hubs', img: '/assets/308f5.png' },
+                { name: 'Protective Travel Pouch', desc: 'Recycled ballistic nylon shell', img: asset('f270d.png') },
+                { name: 'Braided USB-C Cable', desc: '1.2 m lossless audio & fast charge', img: asset('eb0d5.png') },
+                { name: 'Quick Start & Global Warranty', desc: '2-year coverage in 40 hubs', img: asset('308f5.png') },
               ].map((boxItem) => (
                 <div
                   key={boxItem.name}
@@ -926,7 +927,7 @@ export function ProductHaloOneScreen() {
                   }}
                 >
                   <img
-                    src="/assets/308f5.png"
+                    src={asset("308f5.png")}
                     alt="Adaptive ANC"
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />
@@ -972,7 +973,7 @@ export function ProductHaloOneScreen() {
                 >
                   <div style={{ position: 'absolute', right: 0, top: 0, width: 252, height: 252 }}>
                     <img
-                      src="/assets/eb0d5.png"
+                      src={asset("eb0d5.png")}
                       alt="Memory foam"
                       style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                     />
@@ -1009,7 +1010,7 @@ export function ProductHaloOneScreen() {
                 >
                   <div style={{ position: 'absolute', right: 0, top: 0, width: 252, height: 252 }}>
                     <img
-                      src="/assets/f270d.png"
+                      src={asset("f270d.png")}
                       alt="Travel ready"
                       style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                     />
@@ -1078,7 +1079,7 @@ export function ProductHaloOneScreen() {
                   onClick={() => addToCompare(product.slug, true)}
                 >
                   <span>Compare models</span>
-                  <img src="/assets/48831.svg" alt="" width={18} height={18} />
+                  <img src={asset("48831.svg")} alt="" width={18} height={18} />
                 </button>
               </div>
 

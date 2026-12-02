@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { CATALOG } from '../data/catalog';
 
@@ -155,7 +156,7 @@ const INITIAL_CART: CartItem[] = [
     variantCompact: 'Graphite · Travel Bundle',
     unitPriceEur: 359,
     qty: 1,
-    image: '/assets/a9724.png',
+    image: asset('a9724.png'),
   },
   {
     id: 'pulse-buds-pro-signal',
@@ -165,7 +166,7 @@ const INITIAL_CART: CartItem[] = [
     variantCompact: 'Signal · Care 2 years',
     unitPriceEur: 208,
     qty: 1,
-    image: '/assets/fc2dd.png',
+    image: asset('fc2dd.png'),
   },
 ];
 
@@ -293,7 +294,7 @@ function normalizeRoute(pathname: string): string {
 }
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
-  const [route, setRoute] = useState<string>(() => normalizeRoute(window.location.pathname));
+  const [route, setRoute] = useState<string>(() => normalizeRoute(window.location.hash.slice(1) || '/'));
   const [initialFinish, setInitialFinish] = useState<string | null>(null);
   const [searchFilterQuery, setSearchFilterQuery] = useState<string>('');
 
@@ -364,11 +365,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const onPop = () => {
-      setRoute(normalizeRoute(window.location.pathname));
+      setRoute(normalizeRoute(window.location.hash.slice(1) || '/'));
       window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
     };
     window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    window.addEventListener('hashchange', onPop);
+    return () => {
+      window.removeEventListener('popstate', onPop);
+      window.removeEventListener('hashchange', onPop);
+    };
   }, []);
 
   const closeAllOverlays = () => {
@@ -410,8 +415,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     } else if (!target.startsWith('/category/')) {
       setSearchFilterQuery('');
     }
-    if (window.location.pathname !== target) {
-      window.history.pushState({}, '', target);
+    if (window.location.hash.slice(1) !== target) {
+      window.history.pushState({}, '', `#${target}`);
     }
     setRoute(target);
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });

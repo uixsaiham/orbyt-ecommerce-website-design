@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useEffect, useState } from 'react';
 import { REGIONS, useStore } from '../context/StoreContext';
 import { QuantityStepper } from './SharedUI';
@@ -56,12 +57,12 @@ export function RegionModalOverlay() {
               flexShrink: 0,
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
         <div className="search-bar" style={{ width: '100%' }}>
-          <img src="/assets/d979b.svg" alt="" width={18} height={18} />
+          <img src={asset("d979b.svg")} alt="" width={18} height={18} />
           <input
             type="text"
             value={search}
@@ -112,7 +113,7 @@ export function RegionModalOverlay() {
                   {r.currencyBadge}
                 </span>
                 {selected && (
-                  <img src="/assets/01fed.svg" alt="" width={18} height={18} />
+                  <img src={asset("01fed.svg")} alt="" width={18} height={18} />
                 )}
               </button>
             );
@@ -212,7 +213,7 @@ export function MiniBagDrawerOverlay() {
               justifyContent: 'center',
             }}
           >
-            <img src="/assets/e280e.svg" alt="" width={18} height={18} />
+            <img src={asset("e280e.svg")} alt="" width={18} height={18} />
           </button>
         </div>
 
@@ -225,7 +226,7 @@ export function MiniBagDrawerOverlay() {
             gap: 10,
           }}
         >
-          <img src="/assets/22ded.svg" alt="" width={16} height={16} />
+          <img src={asset("22ded.svg")} alt="" width={16} height={16} />
           <span className="t-label-s" style={{ color: 'var(--color-text-success)' }}>
             {lastAddedBanner}
           </span>
@@ -318,14 +319,14 @@ export function MiniBagDrawerOverlay() {
                   slug: 'halo-travel-kit',
                   name: 'Travel Kit',
                   price: 49,
-                  image: '/assets/f270d.png',
+                  image: asset('f270d.png'),
                 },
                 {
                   id: 'cushion-set',
                   slug: 'cushion-set',
                   name: 'Cushion Set',
                   price: 29,
-                  image: '/assets/eb0d5.png',
+                  image: asset('eb0d5.png'),
                 },
               ].map((upsell) => (
                 <div
@@ -390,7 +391,7 @@ export function MiniBagDrawerOverlay() {
                       flexShrink: 0,
                     }}
                   >
-                    <img src="/assets/af756.svg" alt="" width={14} height={14} />
+                    <img src={asset("af756.svg")} alt="" width={14} height={14} />
                   </button>
                 </div>
               ))}
@@ -425,7 +426,7 @@ export function MiniBagDrawerOverlay() {
             onClick={() => navigate('/checkout/shipping')}
           >
             <span>Checkout</span>
-            <img src="/assets/9266c.svg" alt="" width={20} height={20} />
+            <img src={asset("9266c.svg")} alt="" width={20} height={20} />
           </button>
 
           <button

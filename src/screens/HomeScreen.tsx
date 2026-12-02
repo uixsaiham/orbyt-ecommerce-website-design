@@ -1,15 +1,16 @@
+import { asset } from '../assets';
 import React, { useState } from 'react';
 import { CATALOG } from '../data/catalog';
 import { useStore } from '../context/StoreContext';
 import { Badge, Footer, Header, ProductCard, ProductCardData } from '../components/SharedUI';
 
 const CATEGORIES = [
-  { name: 'Audio', image: '/assets/fc2dd.png', to: '/category/audio' },
-  { name: 'Phones', image: '/assets/3ccda.png', to: '/category/phones' },
-  { name: 'Laptops', image: '/assets/90a64.png', to: '/category/laptops' },
-  { name: 'Wearables', image: '/assets/5bb79.png', to: '/category/wearables' },
-  { name: 'Cameras', image: '/assets/34896.png', to: '/category/cameras' },
-  { name: 'Gaming', image: '/assets/dfa6d.png', to: '/category/gaming' },
+  { name: 'Audio', image: asset('fc2dd.png'), to: '/category/audio' },
+  { name: 'Phones', image: asset('3ccda.png'), to: '/category/phones' },
+  { name: 'Laptops', image: asset('90a64.png'), to: '/category/laptops' },
+  { name: 'Wearables', image: asset('5bb79.png'), to: '/category/wearables' },
+  { name: 'Cameras', image: asset('34896.png'), to: '/category/cameras' },
+  { name: 'Gaming', image: asset('dfa6d.png'), to: '/category/gaming' },
 ];
 
 const NEW_ARRIVALS_TABS = ['All', 'Audio', 'Wearables', 'Computing', 'Cameras'] as const;
@@ -22,7 +23,7 @@ const NEW_ARRIVALS: (ProductCardData & { tab: string })[] = [
     spec: 'ANC · 60H · LDAC',
     price: '$349',
     unitPriceEur: 329,
-    image: '/assets/a9724.png',
+    image: asset('a9724.png'),
     badgeText: 'NEW',
     badgeTone: 'Brand',
     tab: 'Audio',
@@ -36,7 +37,7 @@ const NEW_ARRIVALS: (ProductCardData & { tab: string })[] = [
     wasPrice: '$229',
     unitPriceEur: 169,
     wasPriceEur: 209,
-    image: '/assets/fc2dd.png',
+    image: asset('fc2dd.png'),
     badgeText: '-20%',
     badgeTone: 'Sale',
     tab: 'Audio',
@@ -48,7 +49,7 @@ const NEW_ARRIVALS: (ProductCardData & { tab: string })[] = [
     spec: 'GPS · AMOLED · 7 DAYS',
     price: '$299',
     unitPriceEur: 279,
-    image: '/assets/5bb79.png',
+    image: asset('5bb79.png'),
     tab: 'Wearables',
   },
   {
@@ -58,7 +59,7 @@ const NEW_ARRIVALS: (ProductCardData & { tab: string })[] = [
     spec: '6.3" OLED · 256 GB',
     price: '$899',
     unitPriceEur: 849,
-    image: '/assets/3ccda.png',
+    image: asset('3ccda.png'),
     badgeText: 'BEST SELLER',
     badgeTone: 'Ink',
     tab: 'Computing',
@@ -73,7 +74,7 @@ const BESTSELLERS: (ProductCardData & { tab: string })[] = [
     spec: 'M-SERIES · 16 GB · 1 TB',
     price: '$1,299',
     unitPriceEur: 1199,
-    image: '/assets/90a64.png',
+    image: asset('90a64.png'),
     badgeText: 'FREE SHIPPING',
     badgeTone: 'Neutral',
     tab: 'Computing',
@@ -85,7 +86,7 @@ const BESTSELLERS: (ProductCardData & { tab: string })[] = [
     spec: '24 MP · 4K60 · IBIS',
     price: '$1,049',
     unitPriceEur: 979,
-    image: '/assets/34896.png',
+    image: asset('34896.png'),
     tab: 'Cameras',
   },
   {
@@ -95,7 +96,7 @@ const BESTSELLERS: (ProductCardData & { tab: string })[] = [
     spec: '360° · 24H · IP67',
     price: '$199',
     unitPriceEur: 189,
-    image: '/assets/4528c.png',
+    image: asset('4528c.png'),
     badgeText: 'ONLY 3 LEFT',
     badgeTone: 'Warning',
     tab: 'Audio',
@@ -109,7 +110,7 @@ const BESTSELLERS: (ProductCardData & { tab: string })[] = [
     wasPrice: '$175',
     unitPriceEur: 139,
     wasPriceEur: 165,
-    image: '/assets/dfa6d.png',
+    image: asset('dfa6d.png'),
     badgeText: '-15%',
     badgeTone: 'Sale',
     tab: 'Computing',
@@ -161,7 +162,7 @@ export function HomeScreen() {
             }}
           >
             <img
-              src="/assets/308f5.png"
+              src={asset("308f5.png")}
               alt="Halo One Wireless"
               style={{
                 width: '100%',
@@ -243,7 +244,7 @@ export function HomeScreen() {
                 onClick={() => navigate('/product/halo-one')}
               >
                 <span>Shop Halo One</span>
-                <img src="/assets/21ff4.svg" alt="" width={20} height={20} />
+                <img src={asset("21ff4.svg")} alt="" width={20} height={20} />
               </button>
               <button
                 type="button"
@@ -309,22 +310,22 @@ export function HomeScreen() {
         >
           {[
             {
-              icon: '/assets/1e0da.svg',
+              icon: asset('1e0da.svg'),
               title: 'Free express shipping',
               sub: '60+ countries over $99',
             },
             {
-              icon: '/assets/5f52b.svg',
+              icon: asset('5f52b.svg'),
               title: 'Local prices, duties included',
               sub: 'No surprise fees at delivery',
             },
             {
-              icon: '/assets/52c39.svg',
+              icon: asset('52c39.svg'),
               title: '2-year global warranty',
               sub: 'Repairs in 40 service hubs',
             },
             {
-              icon: '/assets/2fc9c.svg',
+              icon: asset('2fc9c.svg'),
               title: '30-day free returns',
               sub: 'Prepaid label in your country',
             },
@@ -426,7 +427,7 @@ export function HomeScreen() {
                       justifyContent: 'center',
                     }}
                   >
-                    <img src="/assets/94ab6.svg" alt="" width={16} height={16} />
+                    <img src={asset("94ab6.svg")} alt="" width={16} height={16} />
                   </span>
                 </div>
                 <div
@@ -546,7 +547,7 @@ export function HomeScreen() {
               }}
             >
               <img
-                src="/assets/c55bc.png"
+                src={asset("c55bc.png")}
                 alt="City mode, on."
                 style={{
                   position: 'absolute',
@@ -588,7 +589,7 @@ export function HomeScreen() {
                   onClick={() => setFilmOpen(true)}
                 >
                   <span>Watch the film</span>
-                  <img src="/assets/5e13c.svg" alt="" width={18} height={18} />
+                  <img src={asset("5e13c.svg")} alt="" width={18} height={18} />
                 </button>
               </div>
             </div>
@@ -618,9 +619,9 @@ export function HomeScreen() {
                 <h3 className="t-h3">Three finishes. One you.</h3>
                 <div style={{ display: 'flex', gap: 12, width: '100%' }}>
                   {[
-                    { label: 'Graphite', img: '/assets/a9724.png' },
-                    { label: 'Porcelain', img: '/assets/27ebc.png' },
-                    { label: 'Signal', img: '/assets/96af7.png' },
+                    { label: 'Graphite', img: asset('a9724.png') },
+                    { label: 'Porcelain', img: asset('27ebc.png') },
+                    { label: 'Signal', img: asset('96af7.png') },
                   ].map((finish) => (
                     <div
                       key={finish.label}
@@ -679,7 +680,7 @@ export function HomeScreen() {
                   }}
                 >
                   <img
-                    src="/assets/4528c.png"
+                    src={asset("4528c.png")}
                     alt="Trade in"
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />

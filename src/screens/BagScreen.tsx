@@ -1,3 +1,4 @@
+import { asset } from '../assets';
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import {
@@ -16,7 +17,7 @@ const RECOMMENDATIONS: ProductCardData[] = [
     name: 'Halo Travel Kit',
     spec: 'CASE · CABLE · ADAPTER',
     unitPriceEur: 49,
-    image: '/assets/f270d.png',
+    image: asset('f270d.png'),
   },
   {
     id: 'cushion-set',
@@ -24,7 +25,7 @@ const RECOMMENDATIONS: ProductCardData[] = [
     name: 'Cushion Set',
     spec: 'MEMORY FOAM · 2 PAIRS',
     unitPriceEur: 29,
-    image: '/assets/eb0d5.png',
+    image: asset('eb0d5.png'),
   },
   {
     id: 'orbit-watch-2',
@@ -32,7 +33,7 @@ const RECOMMENDATIONS: ProductCardData[] = [
     name: 'Orbit Watch 2',
     spec: 'GPS · AMOLED · 7 DAYS',
     unitPriceEur: 279,
-    image: '/assets/5bb79.png',
+    image: asset('5bb79.png'),
     badgeText: 'NEW',
     badgeTone: 'Brand',
   },
@@ -43,7 +44,7 @@ const RECOMMENDATIONS: ProductCardData[] = [
     spec: '360° · 24H · IP67',
     unitPriceEur: 189,
     wasPriceEur: 209,
-    image: '/assets/4528c.png',
+    image: asset('4528c.png'),
     badgeText: '-10%',
     badgeTone: 'Sale',
   },
@@ -128,7 +129,7 @@ export function BagScreen() {
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <img src="/assets/ef68f.svg" alt="" width={20} height={20} />
+                <img src={asset("ef68f.svg")} alt="" width={20} height={20} />
                 <span className="t-label-m" style={{ color: 'var(--color-text-success)' }}>
                   {subtotalEur >= 99
                     ? `You've unlocked free express shipping to ${region.country}`
@@ -234,7 +235,7 @@ export function BagScreen() {
                         {item.variantBag}
                       </p>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                        <img src="/assets/05f01.svg" alt="" width={14} height={14} />
+                        <img src={asset("05f01.svg")} alt="" width={14} height={14} />
                         <span className="t-body-s" style={{ color: 'var(--color-text-success)' }}>
                           In stock · ships in 24h
                         </span>
@@ -319,7 +320,7 @@ export function BagScreen() {
                   }}
                 >
                   {checkoutInfo.isGift && (
-                    <img src="/assets/0da47.svg" alt="" width={14} height={14} />
+                    <img src={asset("0da47.svg")} alt="" width={14} height={14} />
                   )}
                 </span>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
@@ -543,7 +544,7 @@ export function BagScreen() {
                 onClick={() => navigate('/checkout/shipping')}
               >
                 <span>Checkout securely</span>
-                <img src="/assets/9266c.svg" alt="" width={20} height={20} />
+                <img src={asset("9266c.svg")} alt="" width={20} height={20} />
               </button>
 
               <div
@@ -555,7 +556,7 @@ export function BagScreen() {
                   width: '100%',
                 }}
               >
-                <img src="/assets/3b0d2.svg" alt="" width={14} height={14} />
+                <img src={asset("3b0d2.svg")} alt="" width={14} height={14} />
                 <span className="t-body-s" style={{ color: 'var(--color-text-secondary)' }}>
                   Free 30-day returns, worldwide
                 </span>
