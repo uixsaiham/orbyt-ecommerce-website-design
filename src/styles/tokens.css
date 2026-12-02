@@ -1,0 +1,92 @@
+:root {
+  /* Primitives */
+  --ink-950: #0e0f12;
+  --ink-900: #17181c;
+  --ink-800: #22242a;
+  --ink-700: #34363d;
+  --ink-500: #6e6b64;
+  --ink-400: #9a968e;
+
+  --stone-300: #c9c5bc;
+  --stone-200: #dedbd3;
+  --stone-100: #e7e5df;
+  --stone-50: #f3f2ee;
+  --white: #ffffff;
+
+  --signal-600: #e63d0f;
+  --signal-500: #ff4f1f;
+  --signal-100: #ffe6dc;
+
+  --green-500: #1f9d55;
+  --green-100: #ddf3e6;
+  --amber-500: #e8a317;
+  --amber-100: #fcf0d2;
+  --red-500: #d93025;
+  --red-100: #fbe1de;
+  --blue-500: #2f6bff;
+  --blue-100: #e1e9ff;
+
+  /* Semantic Color Collection (Light Mode) */
+  --color-bg-canvas: var(--stone-50);
+  --color-bg-surface: var(--white);
+  --color-bg-subtle: var(--stone-100);
+  --color-bg-inverse: var(--ink-950);
+  --color-bg-inverse-raised: var(--ink-800);
+  --color-bg-brand: var(--signal-500);
+  --color-bg-brand-hover: var(--signal-600);
+  --color-bg-brand-soft: var(--signal-100);
+  --color-bg-success-soft: var(--green-100);
+  --color-bg-warning-soft: var(--amber-100);
+  --color-bg-error-soft: var(--red-100);
+  --color-bg-info-soft: var(--blue-100);
+
+  --color-text-primary: var(--ink-950);
+  --color-text-secondary: var(--ink-500);
+  --color-text-tertiary: var(--ink-400);
+  --color-text-inverse: var(--white);
+  --color-text-brand: var(--signal-500);
+  --color-text-success: var(--green-500);
+  --color-text-error: var(--red-500);
+  --color-text-warning: var(--amber-500);
+
+  --color-border-default: var(--stone-200);
+  --color-border-strong: var(--ink-950);
+  --color-border-brand: var(--signal-500);
+  --color-border-subtle: var(--stone-100);
+
+  --color-icon-primary: var(--ink-950);
+  --color-icon-secondary: var(--ink-500);
+  --color-icon-inverse: var(--white);
+
+  /* Spacing Collection */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-120: 120px;
+
+  /* Radius Collection */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* Typography Families */
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Elevation Effect Styles */
+  --elevation-1: 0px 1px 2px 0px rgba(13, 13, 18, 0.06), 0px 4px 12px 0px rgba(13, 13, 18, 0.05);
+  --elevation-2: 0px 8px 24px -4px rgba(13, 13, 18, 0.08), 0px 2px 6px 0px rgba(13, 13, 18, 0.06);
+  --elevation-3: 0px 24px 64px -12px rgba(13, 13, 18, 0.16);
+}
